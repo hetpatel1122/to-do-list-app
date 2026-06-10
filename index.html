@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Task Manager | Hetkumar Patel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="main-box">
+        <h1>Daily Task Manager</h1>
+        <p class="small-text">Keep track of your daily work and activities.</p>
+
+        <div class="task-input-box">
+            <input type="text" id="taskInput" placeholder="Write your task here">
+            <button id="addTaskBtn">Add</button>
+        </div>
+
+        <div class="filter-box">
+            <button class="filter-btn active" data-type="all">All</button>
+            <button class="filter-btn" data-type="active">Active</button>
+            <button class="filter-btn" data-type="completed">Completed</button>
+        </div>
+
+        <p id="taskCount">Total Tasks: 0</p>
+
+        <ul id="taskList"></ul>
+
+        <p id="noTaskMsg">No task available.</p>
+    </main>
+
+    <footer>
+        <p>Created by Hetkumar Patel</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
